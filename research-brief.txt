@@ -1,5 +1,5 @@
 ZAFAR AHMAD — CARDIOVASCULAR RESEARCH BRIEF
-Updated 26 November 2026. Manuscript statuses checked 26 November 2026 (JSTSP last reported 9 October 2026).
+Updated 29 November 2026. Manuscript statuses checked 29 November 2026 (JSTSP last reported 9 October 2026).
 Portfolio: https://zafar-ahmad-5359.github.io/research.html
 Academic CV: https://zafar-ahmad-5359.github.io/downloads/Zafar-Ahmad-Academic-CV.pdf
 ORCID: https://orcid.org/0009-0005-2295-8548
@@ -27,8 +27,8 @@ Published congress abstracts (ESC Congress 2026, Munich; European Heart Journal,
   DOI: https://doi.org/10.1093/eurheartj/ehag785.4378
   ESC 365: https://esc365.escardio.org/presentation/326198
 
-First-author journal article (accepted, awaiting publication):
-- PCG-to-ECG Signal Reconstruction Using Conditional GAN with Multi-Scale Attention. IEEE Journal of Biomedical and Health Informatics: submitted March 2026; minor revision requested and revised manuscript resubmitted July 2026; second minor revision requested 18 October 2026; accepted for publication 23 November 2026 (manuscript JBHI-01557-2026.R2).
+First-author journal article (published online, IEEE Xplore Early Access, November 2026):
+- PCG-to-ECG Signal Reconstruction Using Conditional GAN with Multi-Scale Attention. IEEE Journal of Biomedical and Health Informatics: submitted March 2026; minor revision requested and revised manuscript resubmitted July 2026; second minor revision requested 18 October 2026; accepted for publication 23 November 2026 (manuscript JBHI-01557-2026.R2); published online November 2026. DOI: https://doi.org/10.1109/JBHI.2026.3758453. Code and weights: https://github.com/ZAFAR-AHMAD-5359/pcg-to-ecg-reconstruction-cgan.
 
 First-author journal manuscript (not accepted or published):
 - Synthetic-ECG-gated phonocardiography for paediatric heart-murmur characterisation: a cross-modal deep-learning method. European Heart Journal – Digital Health: submitted August 2026; major revision requested 23 September 2026; revised manuscript (R1) with a pre-registered re-analysis, under a revised title, submitted October 2026; under review. Not accepted or published.
